@@ -1,4 +1,4 @@
-# EDUCA360 — Atividades Práticas (QUINTA-NOITE 2027)
+# EDUCA360 — Atividades Práticas ( 2027)
 
 Repositório oficial de entregas da turma.
 
